@@ -6,6 +6,12 @@
 
 Play pickleball in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, find a match in Live Courts or invite friends to a private room. Up to four people can play doubles and eight more can watch.
 
+## Privacy and online play
+
+You can play every mode with optional analytics off. Use the shield on the home screen to review your choices. Quick Play uses your character’s name. For a private game, the relay is on by default. Only enable a direct connection if you trust the other player.
+
+[Privacy Policy](https://dinkaholic.io/privacy) · [Terms of Use](https://dinkaholic.io/terms) · [Private contact for privacy or safety concerns](https://dinkaholic.io/privacy#contact)
+
 ## Share feedback
 
 This is the community issue tracker. We welcome reports and ideas through GitHub Issues. The game source is private.
