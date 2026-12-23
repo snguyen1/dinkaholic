@@ -4,7 +4,7 @@
 
 [![Dinkaholic home screen with Kai on the seaside court and buttons for Singles, Doubles, Online, Tutorial and Mini games](images/dinkaholic-home.jpg)](https://dinkaholic.io/)
 
-Play pickleball in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, or invite friends to a private room. Up to four people can play doubles and eight more can watch.
+Play pickleball in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, find a match in Live Courts or invite friends to a private room. Up to four people can play doubles and eight more can watch.
 
 ## Share feedback
 
@@ -23,8 +23,10 @@ Check [existing issues](https://github.com/snguyen1/dinkaholic/issues) first. If
 ## Get on court
 
 - **First game** — Start with **Tutorial** to learn serves, drives, dinks, volleys, lobs and smashes. Try a five-point Quick Match on Beginner when you’re ready.
-- **Play with friends** — Choose **Online → Create room**, then share the invite privately. Guests select **Ready** before the host starts the match.
-- **Watch a match** — Ask the host for a watch link or choose **Online → Watch** and enter the room code.
+- **Find a game** — Open **Live Courts** and choose Singles or Doubles. **Join** lets you choose your athlete and name. **Quick Play** uses your current player and picks a recommended open court on the page. A lower ping means less delay.
+- **Host a public game** — Select **Live Courts → Create court**. Anyone can join an open seat or watch, and people in the room can see your display name.
+- **Play with friends** — Choose **Private → Create room**, then share the invite privately. Guests select **Ready** before the host starts the match.
+- **Watch a match** — Select **Watch** beside a public court. For a private game, ask the host for a watch link or choose **Private → Watch** and enter the room code.
 
 ## Practise a shot
 
