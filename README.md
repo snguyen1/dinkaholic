@@ -4,7 +4,13 @@
 
 [![Dinkaholic home screen with Kai on the seaside court and buttons for Singles, Doubles, Online, Tutorial and Mini games](images/dinkaholic-home.jpg)](https://dinkaholic.io/)
 
-Play pickleball in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, find a match in Live Courts or invite friends to a private room. Up to four people can play doubles and eight more can watch.
+Play pickleball for free in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, find a match in Live Courts or invite friends to a private room. Up to four people can play doubles and eight more can watch.
+
+## Player guides
+
+- [How to play pickleball online](https://dinkaholic.io/how-to-play) covers the controls, two-bounce rule and scoring.
+- [Play with friends](https://dinkaholic.io/multiplayer) explains public courts, private games and doubles teams.
+- [Practise serves, dinks, resets and drops](https://dinkaholic.io/practice) with four mini games.
 
 ## Privacy and online play
 
