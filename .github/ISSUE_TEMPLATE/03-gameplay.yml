@@ -1,0 +1,41 @@
+name: Gameplay and balance feedback
+description: Tell us how a shot, athlete, court, opponent or practice drill feels.
+title: "[Gameplay] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A single rally or drill makes a useful example. This feedback is public. Leave out player names, private room codes, invite links and credentials. For broken controls or crashes, use the [bug report](https://github.com/snguyen1/dinkaholic/issues/new?template=01-bug.yml).
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Which mode were you playing?
+      options:
+        - CPU singles
+        - CPU doubles
+        - Online singles
+        - Online doubles
+        - Tutorial
+        - Mini games
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Match or drill setup
+      description: Include the in-game athlete, difficulty, court, weather and controls if relevant.
+      placeholder: "Kai, Club, West Gym, touch buttons"
+  - type: textarea
+    id: example
+    attributes:
+      label: What did you notice?
+      description: Describe what happened and how often. What felt too easy, too difficult or especially satisfying?
+      placeholder: "When I try to reset a fast drive at the kitchen line…"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you change or keep?
+      description: Tell us how it would affect the way you play.

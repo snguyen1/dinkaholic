@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a new mode, court, control, accessibility option or other improvement.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing ideas](https://github.com/snguyen1/dinkaholic/issues) and suggest one change per issue. This is public. Leave out personal details, room codes, invite links and credentials.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Describe a moment when this would help you or another player.
+      placeholder: "When I practise on my phone, I want to…"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: How would it work?
+      description: Describe what you would see or do in the game.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today?
+      description: Share any workaround or other approach you have tried.

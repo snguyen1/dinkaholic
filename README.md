@@ -1,2 +1,40 @@
-# dinkaholic
-Play pickleball at Dinkaholic.io. Report bugs, request features and share gameplay feedback here.
+# Dinkaholic
+
+**[Play at Dinkaholic.io](https://dinkaholic.io/)** · [Browse feedback](https://github.com/snguyen1/dinkaholic/issues) · [Open an issue](https://github.com/snguyen1/dinkaholic/issues/new/choose)
+
+Play pickleball in your browser on desktop or mobile. Pick one of twelve athletes, take on the CPU in singles or doubles, or invite friends to a private room. Up to four people can play doubles and eight more can watch.
+
+## Share feedback
+
+This is the community issue tracker. We welcome reports and ideas through GitHub Issues. The game source is private.
+
+| What would you like to share? | What helps |
+| --- | --- |
+| [Report a bug](https://github.com/snguyen1/dinkaholic/issues/new?template=01-bug.yml) | Tell us how to reproduce it and what happened on your device. |
+| [Request a feature](https://github.com/snguyen1/dinkaholic/issues/new?template=02-feature.yml) | Describe what you were trying to do and how the change would help. |
+| [Give gameplay and balance feedback](https://github.com/snguyen1/dinkaholic/issues/new?template=03-gameplay.yml) | Describe a specific rally, shot or drill and what felt off. |
+
+Check [existing issues](https://github.com/snguyen1/dinkaholic/issues) first. If someone has already reported the same thing, add a comment with your experience or give it a 👍.
+
+**Issues are public.** Leave out personal information, room codes, invite links and credentials. Crop screenshots before posting. Keep sensitive security details out of public issues.
+
+## Get on court
+
+- **First game** — Start with **Tutorial** to learn serves, drives, dinks, volleys, lobs and smashes. Try a five-point Quick Match on Beginner when you’re ready.
+- **Play with friends** — Choose **Online → Create room**, then share the invite privately. Guests select **Ready** before the host starts the match.
+- **Watch a match** — Ask the host for a watch link or choose **Online → Watch** and enter the room code.
+
+## Practise a shot
+
+Open **Mini games** and pick a drill.
+
+| Drill | Challenge |
+| --- | --- |
+| Feed the Chicken | Dink to a hungry chicken as it moves around the kitchen. |
+| Egg Delivery | Aim your serve at the nest and adjust as the target moves. |
+| Save the Eggs | Block a fast drive before it bounces and drop the ball into the shield. |
+| Third Shot Café | Let the return bounce, then land a soft drop in the saucer. |
+
+---
+
+Development powered by **ChatGPT** and **Gemini**.

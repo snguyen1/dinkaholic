@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a crash, broken control, scoring problem or other unexpected behaviour.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing issues](https://github.com/snguyen1/dinkaholic/issues) first. This report will be public. Remove personal details, private room links and codes from text and screenshots. Do not post credentials or sensitive security details.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "For example, iPhone 15 with Safari or Windows 11 with Chrome"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Game version or build
+      description: Look beside the pickleball logo on the home screen. Include what you can see.
+      placeholder: "For example, v0.21.2"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Home screen or settings
+        - Tutorial
+        - CPU singles
+        - CPU doubles
+        - Online match or lobby
+        - Spectator mode
+        - Mini games
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the controls you used and any relevant match settings.
+      placeholder: |
+        1. Open…
+        2. Choose…
+        3. Tap or press…
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Tell us what you expected and what happened instead. You can attach a cropped screenshot.
+    validations:
+      required: true
